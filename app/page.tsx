@@ -217,7 +217,7 @@ export default function Home() {
       {/* NAVIGATION */}
       <nav className="navbar">
         <a href="#home" className="brand">
-          MOHAN<span>.</span>
+          MOHAN
         </a>
 
         <div className="navlinks">
@@ -285,7 +285,7 @@ export default function Home() {
           <h1>
             Mohanasundaram
             <br />
-            <span>Selvaraj.</span>
+            <span>Selvaraj</span>
           </h1>
 
           <h2>
@@ -726,7 +726,7 @@ export default function Home() {
       <footer>
 
         <a href="#home" className="brand">
-          MOHAN<span>.</span>
+          MOHAN
         </a>
 
         <p>
