@@ -208,7 +208,7 @@ const emailAddress =
   "selvamogu@gmail.com";
 
 const whatsappUrl =
-  "https://wa.me/91861077603";
+  "https://wa.me/918610777603";
 
 export default function Home() {
   return (
