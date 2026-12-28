@@ -85,8 +85,8 @@ const skills = [
 const projects = [
   {
     title: "Mortgage360 Enterprise Analytics",
-    category: "Mortgage Analytics",
-    description: "Mortgage analytics and enterprise reporting solution.",
+    category: "Banking Analytics",
+    description: "Banking analytics and enterprise reporting solution.",
     tech: ["Microsoft Fabric", "Power BI", "SQL"],
     url: "https://github.com/Mohanasundaram-Mohi/Mortgage360-Enterprise-Analytics"
   },
@@ -114,7 +114,7 @@ const projects = [
   {
     title: "Python Mortgage Automation",
     category: "Process Automation",
-    description: "Process automation across 63 mortgage servicing processes.",
+    description: "Process automation across 63 banking servicing processes.",
     tech: ["Python", "Pandas", "OpenPyXL"],
     url: "https://github.com/Mohanasundaram-Mohi"
   },
@@ -132,9 +132,9 @@ const experiences = [
     company: "Moder Solutions India Private Limited",
     role: "Team Leader – Risk & Control",
     period: "March 2026 – Present",
-    description: "Leading risk and control activities, Power BI and Microsoft Fabric initiatives, Python automation and stakeholder delivery for mortgage servicing.",
+    description: "Leading risk and control activities, Power BI and Microsoft Fabric initiatives, Python automation and stakeholder delivery for banking servicing.",
     points: [
-      "Second Line of Defence (2LOD) activities across 63+ mortgage servicing processes.",
+      "Second Line of Defence (2LOD) activities across 63+ banking servicing processes.",
       "Lead Power BI and Microsoft Fabric project delivery.",
       "Drive Python automation and reporting improvements.",
       "Coordinate clients, business stakeholders and leadership."
@@ -149,14 +149,14 @@ const experiences = [
       "Power BI dashboards for Risk & Regulatory, Incident Capture, CFIT and Supervisory Review.",
       "RCSA, control testing and risk assessment.",
       "Change Management, JIRA and stakeholder engagement.",
-      "FHA escalation support and mortgage claims operations."
+      "FHA escalation support and banking claims operations."
     ]
   },
   {
     company: "Infosys",
     role: "Senior Process Executive",
     period: "March 2016 – July 2018",
-    description: "Financial services and US mortgage bankruptcy operations.",
+    description: "Financial services and US banking bankruptcy operations.",
     points: [
       "Bankruptcy proof of claim preparation and reconciliation.",
       "JP Morgan Chase loan reconciliation statements.",
@@ -179,7 +179,7 @@ const featured = [
   {
     icon: Code2,
     title: "Python Automation",
-    text: "Automated mortgage servicing workflows and Excel-based reporting."
+    text: "Automated banking servicing workflows and Excel-based reporting."
   },
   {
     icon: ShieldCheck,
@@ -195,6 +195,44 @@ const featured = [
     icon: Target,
     title: "Strategy & Delivery",
     text: "Strategic planning, technical project leadership and stakeholder engagement."
+  }
+];
+
+const certifications = [
+  {
+    title: "Alteryx Designer Core",
+    issuer: "Alteryx",
+    icon: <Workflow size={27} strokeWidth={1.8} />,
+    description: "Designer Core certification and Alteryx community profile.",
+    url: "https://community.alteryx.com/t5/user/viewprofilepage/user-id/763167"
+  },
+  {
+    title: "PL-300: Power BI Data Analyst",
+    issuer: "Microsoft",
+    icon: <BarChart3 size={27} strokeWidth={1.8} />,
+    description: "Microsoft Certified: Power BI Data Analyst Associate.",
+    url: "https://learn.microsoft.com/en-gb/users/mohans-1790/credentials/af3788f669059980?ref=https%3A%2F%2Fwww.linkedin.com%2F"
+  },
+  {
+    title: "DP-600: Fabric Analytics Engineer",
+    issuer: "Microsoft",
+    icon: <Layers3 size={27} strokeWidth={1.8} />,
+    description: "Microsoft Certified: Fabric Analytics Engineer Associate.",
+    url: "https://learn.microsoft.com/en-gb/users/mohans-1790/credentials/certification/fabric-analytics-engineer-associate"
+  },
+  {
+    title: "Agile Project Management",
+    issuer: "HP LIFE",
+    icon: <ClipboardCheck size={27} strokeWidth={1.8} />,
+    description: "Certificate in Agile project management.",
+    url: "https://www.life-global.org/certificate/077c4ce0-dc01-44f8-95a6-576b42911681"
+  },
+  {
+    title: "AI Tool Workshop",
+    issuer: "CertX",
+    icon: <BrainCircuit size={27} strokeWidth={1.8} />,
+    description: "Certificate of participation in an AI tools workshop.",
+    url: "https://certx.in/certificate/9318e7f9-0234-4ea4-9390-efad88624b8b278583"
   }
 ];
 
@@ -225,6 +263,7 @@ export default function Home() {
           <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
+          <a href="#certifications">Certifications</a>
           <a href="#contact">Contact</a>
         </div>
 
@@ -475,7 +514,7 @@ export default function Home() {
 
             <p className="body-copy">
               I am a Microsoft Fabric and Power BI professional with over
-              10 years of experience across financial services, mortgage servicing,
+              10 years of experience across financial services, banking servicing,
               risk and controls, business execution, data analysis and reporting.
             </p>
 
@@ -484,6 +523,7 @@ export default function Home() {
               engagement with hands-on analytics, data engineering, process
               optimization and Python automation.
             </p>
+
           </div>
 
           <div className="feature-grid">
@@ -506,6 +546,44 @@ export default function Home() {
                 </motion.div>
               );
             })}
+          </div>
+
+          {/* PROJECT HIGHLIGHTS */}
+          <div className="project-highlights">
+            <p className="eyebrow">PROJECT HIGHLIGHTS &amp; STRATEGY</p>
+
+            <motion.article className="feature-card highlight-framework" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+              <Workflow />
+              <h3>End-to-End Delivery Framework</h3>
+              <p><strong>Business Alignment:</strong> Understand objectives, gather requirements and define measurable outcomes.</p>
+              <p><strong>Execution:</strong> Build data models, automate workflows and develop reliable reporting solutions.</p>
+              <p><strong>Governance:</strong> Validate results, manage access, monitor refreshes and maintain reporting quality.</p>
+              <p><strong>Outcome:</strong> Connect business needs with scalable technology and actionable insights.</p>
+            </motion.article>
+
+            <motion.article className="feature-card highlight-one" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+              <BarChart3 />
+              <h3>Power BI – Functional Servicing Monitoring &amp; Call Quality Reports</h3>
+              <p><strong>Technology:</strong> Power BI, Power Query, DAX, SharePoint, SQL, Excel and ADF.</p>
+              <p><strong>Methodology:</strong> Requirements → ETL → Data Modelling → Development → Testing → Publishing → Refresh.</p>
+              <p><strong>Impact:</strong> Improved reporting consistency and leadership visibility across weekly, monthly and yearly KPIs.</p>
+            </motion.article>
+
+            <motion.article className="feature-card highlight-two" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+              <Code2 />
+              <h3>Python Process Automation – Banking Servicing</h3>
+              <p><strong>Technology:</strong> Python, Anaconda, Pandas, NumPy, OpenPyXL, Excel and Copilot.</p>
+              <p><strong>Methodology:</strong> Requirement Analysis → Development → Validation → Automation.</p>
+              <p><strong>Impact:</strong> Reduced monthly processing time from <strong>5 business days to approximately 1 hour</strong> across 63 processes.</p>
+            </motion.article>
+
+            <motion.article className="feature-card highlight-three" initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
+              <Layers3 />
+              <h3>Microsoft Fabric – Data Engineering Project</h3>
+              <p><strong>Technology:</strong> Microsoft Fabric, Lakehouse, Data Warehouse, Dataflow Gen2, Pipelines, PySpark, SQL, PostgreSQL and Azure Blob Storage.</p>
+              <p><strong>Methodology:</strong> Data Ingestion → Bronze Layer → Silver Layer → Gold Layer → Data Warehouse.</p>
+              <p><strong>Impact:</strong> Designed a structured, scalable data architecture to streamline data integration, transformation and reporting.</p>
+            </motion.article>
           </div>
 
         </div>
@@ -662,6 +740,47 @@ export default function Home() {
           <ArrowRight />
         </a>
 
+      </section>
+
+
+      {/* CERTIFICATIONS */}
+      <section className="section content-section" id="certifications">
+        <div className="section-heading">
+          <p className="eyebrow">CREDENTIALS &amp; CONTINUOUS LEARNING</p>
+          <h2>
+            Certifications <span>&amp; Credentials</span>
+          </h2>
+          <p className="body-copy">
+            Professional certifications and learning credentials supporting my expertise in analytics,
+            data engineering, business intelligence and project delivery.
+          </p>
+        </div>
+
+        <div className="projects-grid">
+          {certifications.map((cert, i) => (
+            <motion.article
+              className="project-card"
+              key={cert.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.06 }}
+            >
+              <div className="certification-icon" aria-hidden="true">
+                {cert.icon}
+              </div>
+              <div className="project-number">
+                CERTIFICATION / 0{i + 1}
+              </div>
+              <p className="project-category">{cert.issuer}</p>
+              <h3>{cert.title}</h3>
+              <p>{cert.description}</p>
+              <a href={cert.url} target="_blank" rel="noopener noreferrer">
+                View Credential <ExternalLink size={15} />
+              </a>
+            </motion.article>
+          ))}
+        </div>
       </section>
 
       {/* CONTACT */}
